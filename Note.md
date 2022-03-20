@@ -6,4 +6,8 @@ virtual env in poetry
 `poetry shell`
 
 刪除 virtualenv \
-https://python-poetry.org/docs/managing-environments/#deleting-the-environments
+https://python-poetry.org/docs/managing-environments/#deleting-the-environments \
+`poetry env remove [virtual env name]`
+
+列出該project 所有的virtualenv \
+`poetry env list`
