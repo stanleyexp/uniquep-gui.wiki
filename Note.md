@@ -2,7 +2,7 @@ virtual env in poetry
 
 `/Users/[your_user_name]/Library/Caches/pypoetry/virtualenvs`
 
-進到 virtualenv \
+新增/進到 virtualenv \
 `poetry shell`
 
 刪除 virtualenv \
