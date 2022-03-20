@@ -1,3 +1,9 @@
 virtual env in poetry
 
 `/Users/[your_user_name]/Library/Caches/pypoetry/virtualenvs`
+
+進到virtualenv \
+`poetry shell`
+
+刪除 virtualenv \
+https://python-poetry.org/docs/managing-environments/#deleting-the-environments
