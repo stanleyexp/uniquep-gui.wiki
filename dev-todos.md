@@ -8,5 +8,7 @@
   - input csv format or csv file (alphabet + pinyin, e.g. `八,,ba1`) -> processing with `uniquep` -> save into sqlite3 table
   - progressbar vs. loading spinner
 
+- deploy with pyinstaller (embedded with sqlite3)
+
 ## done
 - tab => search page and upload page
