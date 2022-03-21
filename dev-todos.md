@@ -1,8 +1,11 @@
 - can handle search and upload at the same time
 - search
-  - grid + paging
-  - loading spinner
+  - grid + paging + loading spinner
+  - search table "trie" and paging
+  - download .csv (table "uniqueness point" in sqlite3) + loading spinner
+
 - upload
+  - input csv format or csv file (alphabet + pinyin, e.g. `八,,ba1`) -> processing with `uniquep` -> save into sqlite3 table
   - progressbar vs. loading spinner
 
 ## done
