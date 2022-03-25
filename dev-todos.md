@@ -10,5 +10,9 @@
 
 - deploy with pyinstaller (embedded with sqlite3)
 
+## enhancements
+- sqlite3
+  - materialized view (+refresh)
+  - connection pool
 ## done
 - tab => search page and upload page
