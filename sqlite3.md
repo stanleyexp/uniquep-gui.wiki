@@ -9,6 +9,9 @@
 
 rowed 是本來就有的值，如果有 primary key 也可以用作where條件
 
+算總筆數 \
+`select count(rowid) from uniquep_table`
+
 3.full text search vs. LIKE 效能 \
 [Performance of like '%Query%' vs full text search CONTAINS query](https://stackoverflow.com/a/3214044) \
 基本是 full text search
