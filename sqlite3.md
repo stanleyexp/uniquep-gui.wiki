@@ -29,6 +29,6 @@ SELECT  * FROM table1 where col1 MATCH 'any_random_text'
 ```
 full text search by paging
 ```sql
-SELECT * from (SELECT  ROW_NUMBER() over(order by rowid) rownum, * FROM table1 where table1 = 'any_random_text') where rownum > 10 limit 10;
+SELECT col1, col2 from (SELECT  ROW_NUMBER() over(order by rowid) rownum, * FROM table1 where table1 = 'any_random_text') where rownum > 10 limit 10;
 
 ```
