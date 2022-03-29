@@ -14,7 +14,8 @@ rowed 是本來就有的值，如果有 primary key 也可以用作where條件
 
 3.full text search vs. LIKE 效能 \
 [Performance of like '%Query%' vs full text search CONTAINS query](https://stackoverflow.com/a/3214044) \
-基本是 full text search
+基本是 full text search \
+[Getting Started with SQLite Full-text Search](https://www.sqlitetutorial.net/sqlite-full-text-search/) \
 
 `CREATE VIRTUAL TABLE IF NOT EXISTS [your_virtual_table_name] USING FTS5(col1, col2, ...)` \
 e.g.
@@ -22,8 +23,12 @@ e.g.
 CREATE VIRTUAL TABLE demo_vt USING FTS5(Name, Hint);
 INSERt into demo_vt Select Name, Hint from demo;
 ```
-[Getting Started with SQLite Full-text Search](https://www.sqlitetutorial.net/sqlite-full-text-search/) \
 full text search
 ```sql
 SELECT  * FROM table1 where col1 MATCH 'any_random_text'
+```
+full text search by paging
+```sql
+SELECT * from (SELECT  ROW_NUMBER() over(order by rowid) rownum, * FROM table1 where table1 = 'any_random_text') where rownum > 10 limit 10;
+
 ```
