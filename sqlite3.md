@@ -17,3 +17,8 @@ rowed 是本來就有的值，如果有 primary key 也可以用作where條件
 基本是 full text search
 
 `CREATE VIRTUAL TABLE IF NOT EXISTS [your_virtual_table_name] USING FTS5(col1, col2, ...)`
+e.g.
+```sql
+CREATE VIRTUAL TABLE demo_vt USING FTS5(Name, Hint);
+INSERt into demo_vt Select Name, Hint from demo;
+```
