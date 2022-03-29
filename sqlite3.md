@@ -16,4 +16,4 @@ rowed 是本來就有的值，如果有 primary key 也可以用作where條件
 [Performance of like '%Query%' vs full text search CONTAINS query](https://stackoverflow.com/a/3214044) \
 基本是 full text search
 
-`CREATE VIRTUAL TABLE IF NOT EXISTS User USING FTS5(col1, col2, ...)`
+`CREATE VIRTUAL TABLE IF NOT EXISTS [your_virtual_table_name] USING FTS5(col1, col2, ...)`
