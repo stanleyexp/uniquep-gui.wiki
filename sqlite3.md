@@ -22,5 +22,8 @@ e.g.
 CREATE VIRTUAL TABLE demo_vt USING FTS5(Name, Hint);
 INSERt into demo_vt Select Name, Hint from demo;
 ```
-
-[Getting Started with SQLite Full-text Search](https://www.sqlitetutorial.net/sqlite-full-text-search/)
+[Getting Started with SQLite Full-text Search](https://www.sqlitetutorial.net/sqlite-full-text-search/) \
+full text search
+```sql
+SELECT  * FROM table1 where col1 MATCH 'any_random_text'
+```
