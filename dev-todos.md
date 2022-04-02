@@ -1,7 +1,7 @@
-- can handle search and upload at the same time
+- can handle search and upload at the same time (multi thread)
 - search
   - loading spinner
-  - search table "trie"
+  - search table "trie" (materialized paths)
   - download .csv (table "uniqueness point" in sqlite3) + loading spinner
 
 - upload
