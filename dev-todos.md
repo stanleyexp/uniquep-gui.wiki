@@ -1,7 +1,7 @@
 - can handle search and upload at the same time
 - search
-  - grid + paging + loading spinner
-  - search table "trie" and paging
+  - loading spinner
+  - search table "trie"
   - download .csv (table "uniqueness point" in sqlite3) + loading spinner
 
 - upload
@@ -16,3 +16,4 @@
   - connection pool
 ## done
 - tab => search page and upload page
+- search and paging
