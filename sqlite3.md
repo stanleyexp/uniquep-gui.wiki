@@ -32,3 +32,5 @@ full text search by paging
 SELECT col1, col2 from (SELECT  ROW_NUMBER() over(order by rowid) rownum, * FROM table1 where table1 = 'any_random_text') where rownum > 10 limit 10;
 
 ```
+4.closure pattern \
+[closure table pattern in Python + sqlite3](https://github.com/NJdevPro/Closure-Table)
