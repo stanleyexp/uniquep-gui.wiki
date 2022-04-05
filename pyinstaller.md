@@ -1,1 +1,1 @@
-pyinstaller
+` pyinstaller -w --onefile main.py`
