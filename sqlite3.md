@@ -34,3 +34,5 @@ SELECT col1, col2 from (SELECT  ROW_NUMBER() over(order by rowid) rownum, * FROM
 ```
 4.closure pattern \
 [closure table pattern in Python + sqlite3](https://github.com/NJdevPro/Closure-Table)
+
+5.[python-sqlite-thread-safety](https://ricardoanderegg.com/posts/python-sqlite-thread-safety/)
