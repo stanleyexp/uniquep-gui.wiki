@@ -1,1 +1,1 @@
-` pyinstaller -w --onefile main.py`
+` pyinstaller -w --onefile uniquep-gui.py`
