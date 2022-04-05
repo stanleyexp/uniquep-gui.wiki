@@ -41,9 +41,9 @@ SELECT col1, col2 from (SELECT  ROW_NUMBER() over(order by rowid) rownum, * FROM
 
 ```sql
 INSERT INTO table_name (ID, Name, Hint)
-  VALUES (2, 'name2', 'hint2') -- excluded
+  VALUES (2, 'name2', 'hint2') -- EXCLUDED
   ON CONFLICT (ID) DO
-  UPDATE SET Hint=excluded.Hint,
-  Name = excluded.Name
-  WHERE excluded.ID> table_name.ID; -- where optional
+  UPDATE SET Hint=EXCLUDED.Hint,
+  Name = EXCLUDED.Name
+  WHERE EXCLUDED.ID> table_name.ID; -- where optional
 ```
