@@ -1,0 +1,1 @@
+[Demo worker threadpool and report progress in PyQT.](https://gist.github.com/ksvbka/1f26ada0c6201c2cf19f59b100d224a9)
