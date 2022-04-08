@@ -9,3 +9,6 @@
 https://stackoverflow.com/questions/38811966/error-when-creating-executable-file-with-pyinstaller
 
 https://jdhao.github.io/2019/10/14/python_script_to_exe/
+
+upx 只對 windows 有效 \
+https://github.com/pyinstaller/pyinstaller/discussions/6275
